@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Distance Challenge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CAR DISTANCE CHALLENGE</h1>
+            <p class="tagline">走行距離で競い合う、新感覚ドライビングゲーム</p>
+        </header>
+
+        <main>
+            <div class="car-display" id="carContainer">
+                <!-- 3D Car will be rendered here -->
+                <div class="loading">Loading...</div>
+            </div>
+
+            <div class="input-section">
+                <h2>あなたの走行距離を記録</h2>
+                <form id="distanceForm">
+                    <div class="input-group">
+                        <input type="number" id="distance" placeholder="走行距離 (km)" min="0" step="0.1" required>
+                        <input type="text" id="username" placeholder="ユーザー名" required>
+                    </div>
+                    <button type="submit" class="submit-btn">記録する</button>
+                </form>
+            </div>
+
+            <div class="leaderboard">
+                <h2>🏆 リーダーボード</h2>
+                <div class="leaderboard-list" id="leaderboard">
+                    <!-- Leaderboard entries will be added here -->
+                    <div class="loading">読み込み中...</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 Car Distance Challenge. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
